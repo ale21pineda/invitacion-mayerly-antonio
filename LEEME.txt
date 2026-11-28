@@ -1,0 +1,21 @@
+INVITACIÓN DIGITAL - MAYERLY & ANTONIO
+
+Abre index.html en tu navegador para probar la invitación.
+
+DISEÑO RESPONSIVO
+La página incluye ajustes para computadora, tablet y celulares, incluidos teléfonos estrechos. El contenido, la galería, el calendario, el reproductor y los botones se adaptan al ancho de pantalla.
+
+FOTOGRAFÍAS
+Coloca las fotografías dentro de la carpeta img con estos nombres:
+- pareja-principal.jpg
+- galeria-1.jpg
+- galeria-2.jpg
+- galeria-3.jpg
+- galeria-4.jpg
+- galeria-5.jpg (quinta foto, centrada)
+
+SELLO
+La imagen del sello debe conservarse como img/sello-ma.png.
+
+NOTA
+La reproducción de la canción dentro del reproductor depende de Spotify y de las condiciones de acceso de cada invitado. El enlace permite abrirla directamente en Spotify.
